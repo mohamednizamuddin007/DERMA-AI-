@@ -2,9 +2,7 @@
 
 ### AI-Powered Skin Health Monitoring & Dermatology Assistance Platform
 
----
-
-# 🚨 Problem Statement
+## 🚨 Problem Statement
 
 Skin diseases are among the most commonly ignored health issues, especially among workers who are regularly exposed to harsh environments.
 
@@ -21,9 +19,7 @@ As a result, conditions that could have been treated early are often ignored unt
 
 This creates a gap between early symptom detection and timely medical treatment.
 
----
-
-# 💡 Solution
+## 💡 Solution
 
 DermaAI is designed to bridge this gap by providing an accessible platform for preliminary skin-health assessment and healthcare navigation.
 
@@ -39,9 +35,7 @@ The platform enables users to:
 
 Rather than replacing medical professionals, DermaAI encourages early awareness and faster access to healthcare services.
 
----
-
-# ✨ Features
+## ✨ Features
 
 ### 📸 AI Skin Analysis
 
@@ -100,9 +94,7 @@ Rather than replacing medical professionals, DermaAI encourages early awareness 
 * Protected patient records
 * Secure cloud-based storage
 
----
-
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 ### Frontend
 
@@ -135,9 +127,7 @@ Rather than replacing medical professionals, DermaAI encourages early awareness 
 * i18next
 * React-i18next
 
----
-
-# 🎯 Target Users
+## 🎯 Target Users
 
 * Firecracker Industry Workers
 * Factory Employees
@@ -148,9 +138,7 @@ Rather than replacing medical professionals, DermaAI encourages early awareness 
 * Elderly Individuals
 * General Public
 
----
-
-# 🔮 Future Scope
+## 🔮 Future Scope
 
 * Mobile Application Development
 * Telemedicine Integration
@@ -160,9 +148,7 @@ Rather than replacing medical professionals, DermaAI encourages early awareness 
 * Digital Prescription Support
 * Advanced Skin Disease Monitoring
 
----
-
-# ❤️ Vision
+## ❤️ Vision
 
 We believe healthcare support should be accessible to everyone, including workers and communities that are often overlooked.
 
